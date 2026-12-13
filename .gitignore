@@ -1,0 +1,27 @@
+# Raw datasets
+data/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+.env
+
+# IDE settings
+.spyderproject
+.spyproject/
+.vscode/
+.idea/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# macOS system files
+.DS_Store
+
+# Temporary Excel files
+~$*.xlsx
