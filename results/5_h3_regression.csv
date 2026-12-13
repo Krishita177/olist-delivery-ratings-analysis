@@ -1,0 +1,5 @@
+,Coefficient,Std. Error,t,p-value
+Intercept,4.7406,0.0072,655.26,< 0.001
+delivery_days,-0.0445,0.0004,-106.29,< 0.001
+price,-0.0,0.0,-0.74,0.4592
+freight_value,-0.002,0.0002,-9.99,< 0.001
